@@ -1,0 +1,20 @@
+display_name: "焊丝招投标商机查询"
+display_name_en: "Welding Wire Tender Search"
+short_description: "查询焊丝招投标商机，按原文核验型号、丝径、包装、适用母材和交货要求"
+description: "查询实心、药芯、埋弧及氩弧焊丝招标、中标与采购意向，区分焊丝、其他焊材、焊机设备和焊接工程；默认全国近30个自然日第1页、每页10条，分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $welding-wire-tender-search 查询焊丝招投标商机，说明范围、采购阶段及待核验事项。"
+examples_zh:
+  - "查询全国近30天焊丝招投标商机，先展示第1页。"
+  - "查江苏实心焊丝、药芯焊丝和埋弧焊丝采购项目，核验型号、丝径、包装、母材和交货要求。"
+  - "分析近6个月焊丝招标与中标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide welding wire tender opportunities from the past 30 days, starting with page one."
+  - "Find solid, flux-cored and submerged-arc welding wire procurement in Jiangsu; verify classifications, diameters, packaging, base metals and delivery requirements."
+  - "Analyze the regional distribution of welding wire tender and award notices over six months, stating sample limits."
+interface:
+  display_name: "焊丝招投标商机查询"
+  display_name_en: "Welding Wire Tender Search"
+  short_description: "查询焊丝招投标商机，按原文核验型号、丝径、包装、适用母材和交货要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $welding-wire-tender-search 查询全国近30天焊丝招投标商机，先展示第1页。"
